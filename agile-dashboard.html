@@ -66,6 +66,24 @@
   .date{font-size:10px;color:#6b7280;display:flex;align-items:center;gap:3px}
   .avatar{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#c73e1d,#e8a87c);color:#fff;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center}
   .footer{border-top:1px solid var(--line);padding:12px 24px;background:#fff;color:#6b7280;font-size:12px}
+.closed-wrap{padding:0 24px 32px}
+.closed-panel{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.closed-panel>summary{cursor:pointer;padding:12px 16px;font-size:13px;font-weight:600;color:#374151;list-style:none;display:flex;align-items:center;gap:8px;user-select:none}
+.closed-panel>summary::-webkit-details-marker{display:none}
+.closed-panel>summary:hover{background:#f9fafb}
+.closed-panel>summary .chev{transition:transform .15s;color:#9ca3af;font-size:11px}
+.closed-panel[open]>summary .chev{transform:rotate(90deg)}
+.closed-panel>summary .tag-count{background:#f3f4f6;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:11px;color:#6b7280;font-weight:600}
+.closed-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.closed-row{display:flex;gap:10px;align-items:flex-start;padding:10px 16px;border-bottom:1px solid #f3f4f6;font-size:12px}
+.closed-row:last-child{border-bottom:0}
+.closed-row:hover{background:#fafafa}
+.closed-ticket{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;font-weight:700;color:#6b7280;background:#f3f4f6;border:1px solid var(--line);padding:2px 6px;border-radius:4px;white-space:nowrap;margin-top:1px}
+.closed-main{flex:1;min-width:0}
+.closed-title{font-weight:600;color:#6b7280;text-decoration:line-through;text-decoration-color:#d1d5db;font-size:12.5px;margin:0 0 2px}
+.closed-reason{color:#9ca3af;font-size:11px;margin:0}
+.closed-date{color:#9ca3af;font-size:11px;white-space:nowrap;margin-top:1px}
+.closed-empty{padding:14px 16px;color:#9ca3af;font-size:12px}
   .footer a{color:var(--accent);text-decoration:none}
   .empty-state{text-align:center;color:#9ca3af;font-size:12px;padding:20px 10px}
   /* column dot colors */
@@ -442,24 +460,14 @@
     <div class="col-header">
       <div class="col-title">
         <div class="col-name"><span class="col-dot dot-review"></span> Review</div>
-        <span class="count">4</span>
+        <span class="count">3</span>
       </div>
       <div class="wip">Validate, gather feedback, polish</div>
       <div class="policy">Creative and technical work moves here when ready for review. Set a review deadline so it doesn't stall.</div>
     </div>
     <div class="col-body">
 
-      <div class="epic-group">
-        <div class="epic-header"><span class="epic-icon">🛡️</span> Embedded Security <span class="epic-code">SEC</span></div>
-        <div class="epic-bar"><div class="epic-progress pg-sec" style="width:80%"></div></div>
-        <article class="card">
-          <div class="card-top"><span class="ticket">SEC-002</span><span class="itype i-story">Story</span></div>
-          <h3 class="card-title">wolfSSL AM26xx build notes</h3>
-          <p class="card-desc">Document compiler flags, CCS project setup, and first successful build. Ready for peer review.</p>
-          <div class="tags"><span class="tag t-sec">Docs</span></div>
-          <div class="meta"><div class="meta-left"><span class="priority p-medium">Medium</span><span class="points">⚡ 3</span></div><div class="date">📅 This sprint</div><div class="avatar">AK</div></div>
-        </article>
-      </div>
+      
 
       <div class="epic-group">
         <div class="epic-header"><span class="epic-icon">🤖</span> AI / Automation <span class="epic-code">AI</span></div>
@@ -500,7 +508,7 @@
     <div class="col-header">
       <div class="col-title">
         <div class="col-name"><span class="col-dot dot-done"></span> Done</div>
-        <span class="count">4</span>
+        <span class="count">5</span>
       </div>
       <div class="wip">Completed this sprint</div>
       <div class="policy">Celebrate wins. Use in sprint review and velocity calculation.</div>
@@ -550,9 +558,37 @@
           <div class="meta"><div class="meta-left"><span class="priority p-medium">Medium</span><span class="points">⚡ 2</span></div><div class="date">✅ Oct 2026</div><div class="avatar">AK</div></div>
         </article>
       </div>
+      <div class="epic-group">
+        <div class="epic-header"><span class="epic-icon">🛡️</span> Embedded Security <span class="epic-code">SEC</span></div>
+        <div class="epic-bar"><div class="epic-progress pg-sec" style="width:100%"></div></div>
+        <article class="card">
+          <div class="card-top"><span class="ticket">SEC-002</span><span class="itype i-story">Story</span></div>
+          <h3 class="card-title">wolfSSL AM26xx build notes</h3>
+          <p class="card-desc">Completed — compiler flags, CCS project setup, and first successful build documented.</p>
+          <div class="tags"><span class="tag t-sec">Docs</span></div>
+          <div class="meta"><div class="meta-left"><span class="priority p-medium">Medium</span><span class="points">⚡ 3</span></div><div class="date">✅ Completed</div><div class="avatar">AK</div></div>
+        </article>
+      </div>
+
 </div>
   </section>
 
+
+<div class="closed-wrap">
+  <details class="closed-panel">
+    <summary><span class="chev">▶</span> Rejected / Closed <span class="tag-count">1</span></summary>
+    <div class="closed-list">
+      <div class="closed-row">
+        <span class="closed-ticket">EXP-002</span>
+        <div class="closed-main">
+          <p class="closed-title">Japanese Language Learning</p>
+          <p class="closed-reason">Rejected — 6-week daily vocabulary plan dropped, not pursuing this cycle.</p>
+        </div>
+        <span class="closed-date">2026-12-01</span>
+      </div>
+    </div>
+  </details>
+</div>
 </main>
 
 <footer class="footer">
