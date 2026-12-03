@@ -143,7 +143,7 @@
 
   <div class="metrics">
     <span class="metric">8 Workstreams</span>
-    <span class="metric">32 items</span>
+    <span class="metric">33 items</span>
     <span class="metric">In Progress: 8</span>
     <span class="metric">Blocked: 4</span>
     <span class="metric">Sprint capacity: 26 pts + habits</span>
@@ -253,14 +253,24 @@
     <div class="col-header">
       <div class="col-title">
         <div class="col-name"><span class="col-dot dot-ready"></span> Ready</div>
-        <span class="count">3</span>
+        <span class="count">4</span>
       </div>
       <div class="wip">Refined · estimated · can enter next sprint</div>
       <div class="policy">Items here are clear enough to start. Pull during sprint planning.</div>
     </div>
     <div class="col-body">
 
-      
+      <div class="epic-group">
+        <div class="epic-header"><span class="epic-icon">🛡️</span> Embedded Security <span class="epic-code">SEC</span></div>
+        <div class="epic-bar"><div class="epic-progress pg-sec" style="width:80%"></div></div>
+        <article class="card">
+          <div class="card-top"><span class="ticket">SEC-007</span><span class="itype i-project">Project</span></div>
+          <h3 class="card-title">DICE Enablement on AM26xx</h3>
+          <p class="card-desc">Bring TCG DICE to AM263Px: derive a CDI from the device UDS/SMPK, build the layered identity (alias key + certificate), and expose attestation through the HSM. Nothing DICE-specific exists in TIFS today; HKDF, AES-CMAC KDF, ECDSA keygen and cert_auth parsing are already in-tree.</p>
+          <div class="tags"><span class="tag t-sec">DICE</span><span class="tag t-sec">Attestation</span><span class="tag t-sec">AM26xx</span></div>
+          <div class="meta"><div class="meta-left"><span class="priority p-high">High</span><span class="points">⚡ 13</span></div><div class="date">📅 Next</div><div class="avatar">AK</div></div>
+        </article>
+      </div>
 
       <div class="epic-group">
         <div class="epic-header"><span class="epic-icon">🤖</span> AI / Automation <span class="epic-code">AI</span></div>
