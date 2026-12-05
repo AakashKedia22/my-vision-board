@@ -527,7 +527,7 @@
     <div class="col-header">
       <div class="col-title">
         <div class="col-name"><span class="col-dot dot-review"></span> Review</div>
-        <span class="count">3</span>
+        <span class="count">2</span>
       </div>
       <div class="wip">Validate, gather feedback, polish</div>
       <div class="policy">Creative and technical work moves here when ready for review. Set a review deadline so it doesn't stall.</div>
@@ -552,13 +552,6 @@
         <div class="epic-header"><span class="epic-icon">🛡️</span> Embedded Security Platform <span class="epic-code">SEC</span></div>
         <div class="epic-bar"><div class="epic-progress pg-sec" style="width:75%"></div></div>
         <article class="card">
-          <div class="card-top"><span class="ticket">SEC-004</span><span class="itype i-project">Project</span></div>
-          <h3 class="card-title">TIFS Rust Optimisation</h3>
-          <p class="card-desc">Review the Rust TIFS port against C for performance, memory, coverage, static analysis, and production hardening.</p>
-          <div class="tags"><span class="tag t-sec">Rust</span><span class="tag t-sec">TIFS</span></div>
-          <div class="meta"><div class="meta-left"><span class="priority p-high">High</span><span class="points">⚡ 8</span></div><div class="date">📅 This sprint</div><div class="avatar">AK</div></div>
-        </article>
-        <article class="card">
           <div class="card-top"><span class="ticket">SEC-006</span><span class="itype i-project">Project</span></div>
           <h3 class="card-title">ZephyrOS Enablement</h3>
           <p class="card-desc">Review the AM263Px Zephyr port, TI HAL integration, HSM/direct TRNG entropy drivers, and board-level tests.</p>
@@ -575,16 +568,24 @@
     <div class="col-header">
       <div class="col-title">
         <div class="col-name"><span class="col-dot dot-done"></span> Done</div>
-        <span class="count">0</span>
+        <span class="count">1</span>
       </div>
       <div class="wip">Completed this sprint</div>
       <div class="policy">Celebrate wins. Use in sprint review and velocity calculation.</div>
     </div>
     <div class="col-body">
 
-
-
-
+      <div class="epic-group">
+        <div class="epic-header"><span class="epic-icon">🛡️</span> Embedded Security Platform <span class="epic-code">SEC</span></div>
+        <div class="epic-bar"><div class="epic-progress pg-sec" style="width:100%"></div></div>
+        <article class="card">
+          <div class="card-top"><span class="ticket">SEC-004</span><span class="itype i-project">Project</span></div>
+          <h3 class="card-title">TIFS Rust Optimisation</h3>
+          <p class="card-desc">Completed — Rust TIFS port reviewed against C: 28/30 suite parity, cycle deltas under 3%, 6,447 certs + 2M fuzz mutants and 25.8M hsmserver cases identical.</p>
+          <div class="tags"><span class="tag t-sec">Rust</span><span class="tag t-sec">TIFS</span></div>
+          <div class="meta"><div class="meta-left"><span class="priority p-high">High</span><span class="points">⚡ 8</span></div><div class="date">✅ Completed</div><div class="avatar">AK</div></div>
+        </article>
+      </div>
 
 </div>
   </section>
